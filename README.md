@@ -4,11 +4,13 @@
 
 ## 下載與更新
 
-[下載最新版](https://github.com/odyliao-lab/pikmin-control-center-releases/releases/latest)。目前版本以Releases與`update.properties`為準，各版已驗／待驗範圍見Release說明，不表示所有功能全面穩定。
+[手機版下載](https://github.com/odyliao-lab/pikmin-control-center-releases/releases/latest) · [MuMu 模擬器版下載](https://github.com/odyliao-lab/pikmin-control-center-releases/releases?q=mumu&expanded=true)
 
-在控制中心「系統 → 版本更新」檢查、下載，再由Android確認安裝。自動檢查預設開啟，可自行關閉；不靜默安裝。同套件、同簽章的正常升級保留設定與紀錄，若簽章不符請勿直接移除安裝，先備份並核對來源。工作或停止清理未完成時會阻擋更新。
+手機版在控制中心「系統 → 版本更新」檢查、下載，再由Android確認安裝。自動檢查預設開啟，可自行關閉；不靜默安裝。同套件、同簽章的正常升級保留設定與紀錄，若簽章不符請勿直接移除安裝，先備份並核對來源。工作或停止清理未完成時會阻擋更新。
 
-## 環境與核心
+MuMu 版使用 `mumu-v` 版本標籤。同頁提供主 APK、所需的同版功能套件、配對核心 ZIP 和 SHA-256。支援的 MuMu Android、遊戲與核心版本見各版 Release。
+
+## 手機環境與核心
 
 - APK最低Android9，主要裝置驗證為已root的Android14／arm64／Magisk／Zygisk。
 - 遊戲相關功能目前只支援Pikmin Bloom **153.0**，不是任意遊戲版本。0.15.20配對統一核心**1.5.33/code101**，包含原生自動化及GPS Copy。
